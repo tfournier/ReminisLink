@@ -3,10 +3,10 @@ module github.com/tfournier/ReminisLink
 go 1.27.4
 
 require (
-	github.com/BrandonKowalski/gabagool/v2 v2.26.6
+	github.com/BrandonKowalski/gabagool/v2 v2.30.0
 	github.com/BurntSushi/toml v1.6.0
 	github.com/grandcat/zeroconf v1.0.0
-	github.com/miekg/dns v1.1.73
+	github.com/miekg/dns v1.1.74
 	github.com/skip2/go-qrcode v0.0.0-20200617195104-da1b6568686e
 	github.com/veandco/go-sdl2 v0.4.40
 	golang.org/x/text v0.44.0
